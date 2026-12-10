@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: RaidBuffChecker
+## Notes: Class-aware raid buff and consumable checker for WoW Forever.
+## Author: Alen Inal-Ipa
+## Version: 1.0.0
+## SavedVariables: RaidBuffCheckerDB
+## AllowLoadGameType: forever
+## ExcludeLoadGameType: standard, classic
+
+Config.lua
+Buffs.lua
+Consumables.lua
+UI.lua
+RaidBuffChecker.lua
